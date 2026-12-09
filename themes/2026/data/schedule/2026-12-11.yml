@@ -15,9 +15,6 @@
 - time: "15:30"
   events:
     - name: "Przerwa kawowa"
-- time: "16:00"
-  events:
-    - name: "Prezentacja UBS"
 - time: "16:20"
   events:
     - name: "O wężu, który rozwiązał równanie różniczkowe"
