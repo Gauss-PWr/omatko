@@ -12,10 +12,10 @@
       abstract: |-
         Krzywa dzwonowa to wykres funkcji exp(−x²). Łatwo sprawdzić, że n-ta pochodna tej funkcji zmienia znak n razy. W latach 40. własność ta posłużyła I. J. Schoenbergowi do zdefiniowania klasy funkcji o kształcie dzwonu. Przedstawię bogatą historię badań tej klasy, jej fascynujące własności i nieoczekiwane związki z równaniami różniczkowymi i procesami stochastycznymi. Będzie o błędnym dowodzie, który na załatanie czekał 35 lat; o roli przypadku w pracy matematyka; o nadambitnym studencie, który jednak odniósł sukces; i o otwartych problemach, z którymi wciąż nie radzą sobie LLM-y.
 
-- time: "15:30"
+- time: "16:00"
   events:
     - name: "Przerwa kawowa"
-- time: "16:20"
+- time: "16:30"
   events:
     - name: "O wężu, który rozwiązał równanie różniczkowe"
       speaker: "Monika Brattig"
@@ -33,10 +33,10 @@
       type: "Blok stosowany"
       abstract: |-
         Celem referatu jest charakterystyka matematycznych podstaw oraz właściwości aplikacyjnych Nieujemnej Faktoryzacji Macierzy (NMF), stanowiącej alternatywną i silnie zorientowaną na interpretowalność technikę redukcji wymiarowości i ekstrakcji cech wektorowych. Wskazane zostaną kluczowe różnice pomiędzy NMF a klasycznymi metodami redukcji wymiarów (SVD i PCA). W dalszej części przedstawione zostaną wybrane zastosowania NMF – m.in. w analizie skupień, bi-klasteryzacji, przetwarzaniu obrazów, analizie sygnałów i nienadzorowanym uczeniu maszynowym – ze szczególnym uwzględnieniem zalet i ograniczeń tej metody. Zaprezentowane zostaną również alternatywne warianty rozkładu, w tym m.in. fairer NMF radzące sobie z niezbalansowaniem klas.
-- time: "16:50"
+- time: "17:00"
   events:
     - name: "Przerwa kawowa + pizzerki"
-- time: "17:30"
+- time: "17:40"
   events:
     - name: "Trochę ogólniej o odkryciu Hamiltona"
       speaker: "Wiktor Smolak"
@@ -48,7 +48,7 @@
       type: "Blok stosowany"
       abstract: |-
         Treningi o tej samej liczbie powtórzeń i średnim ciężarze mogą różnić się organizacją serii. Na przykładzie realnego planu trójboisty pokażę, jak topologiczna analiza danych pomaga badać podobieństwo i powtarzalność treningów. Wykorzystując homologie persystentne, omówię powstawanie pętli oraz wpływ doboru cech, reprezentacji czasu i skali odległości na otrzymane struktury. Wyniki porównam z prostymi opisami programu, wskazując możliwości wykorzystania tych analiz oraz granice ich interpretacji. Przedstawię też kierunki weryfikacji wyników na nowych danych.
-- time: "18:00"
+- time: "18:10"
   events:
     - name: "Niech moc będzie z nami, czyli o co chodzi w tym całym forsingu"
       speaker: "Bartosz Kamiński"
@@ -63,7 +63,7 @@
       abstract: |-
         Klasyczna ekonomia zakłada, że w warunkach niepewności zawsze dążymy do maksymalizacji matematycznej wartości oczekiwanej. Jednak badania Daniela Kahnemana i Amosa Tversky'ego dowodzą, że ludzki umysł systematycznie łamie aksjomaty rachunku prawdopodobieństwa.
         Wystąpienie rozpocznę od krótkiego eksperymentu decyzyjnego na żywo z udziałem publiczności. Sprawdzę w nim, jak jedno słowo w opisie problemu potrafi całkowicie odwrócić nasze wybory przy identycznej wartości oczekiwanej. Następnie przełożę wyniki tego doświadczenia na język analizy matematycznej. Omówię własności funkcji wartości (jej asymetrię, brak różniczkowalności w zerze oraz tytułową wklęsłość dla zysków i wypukłość dla strat), a także nieliniową funkcję wag decyzyjnych. Na koniec podstawię wyniki głosowania z sali do równań teorii perspektywy i pokażę, jak dokładnie matematyka potrafi przewidzieć ludzką irracjonalność.
-- time: "18:30"
+- time: "18:40"
   events:
     - name: "Zakończenie dnia 1."
 - time: "19:00"
