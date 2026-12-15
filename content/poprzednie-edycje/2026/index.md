@@ -18,7 +18,7 @@ eventDate = "11–13 grudnia 2026"
 
 1. „Mat w #nieskończoność” – Tymon Świtalski (Politechnika Wrocławska)
 2. „Niech moc będzie z nami, czyli o co chodzi w tym całym forsingu” – Bartosz Kamiński (Politechnika Łódzka)
-3. „Paradoks Mycielskiego-Sierpińskiego” – Michał Warmuz
+3. „Paradoks Mycielskiego-Sierpińskiego” – Michał Warmuz (Akademia Górniczo-Hutnicza w Krakowie)
 
 ### Plakat
 
