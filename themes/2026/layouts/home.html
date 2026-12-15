@@ -4,6 +4,10 @@
 
   {{ partial "sections/about.html" . }}
 
+  {{ if .Site.Params.show_latest_edition }}
+    {{ partial "sections/last_edition.html" . }}
+  {{ end }}
+
   {{ if .Site.Params.show_latest_news }}
     {{ partial "sections/latest_news.html" . }}
   {{ end }}

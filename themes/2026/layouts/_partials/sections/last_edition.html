@@ -1,0 +1,23 @@
+<section id="article" class="article">
+  {{ range last 1 (where .Site.RegularPages "Section" "poprzednie-edycje") }}
+    <article class="article-container">
+      <h1 class="last-edition-header">{{ .Title }} edycja OMatKo!!!</h1>
+      <p class="edition-date">{{ .Params.eventDate }}</p>
+      <div class="article-banner">
+        {{ with .Resources.GetMatch (printf "%s*" (string .Params.eventYear)) }}
+        <a class="glightbox" data-href="{{ .RelPermalink }}" data-type="image">
+          <img src="{{ .RelPermalink }}" alt="Banner for {{ $.Title }}" />
+        </a>
+        {{ else }}
+        {{ end }}
+      </div>
+      <div class="article-content">
+        {{ .Content }}
+      </div>
+
+    </article>
+  {{ end }}
+  <button onclick="location.href='/poprzednie-edycje/'" class="history-back" style="align-self: center;">
+    Więcej poprzednich edycji &nbsp;<i class="fa fa-arrow-right" aria-hidden="true"></i>
+  </button>
+</section>

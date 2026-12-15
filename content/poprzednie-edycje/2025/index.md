@@ -4,6 +4,9 @@ eventYear = 2025
 eventDate = "5–7 grudnia 2025"
 +++
 
+[Pobierz program XII edycji](/poprzednie-edycje/2025/harmonogram_omatko2025.pdf)
+
+
 ## Zwycięskie wykłady i plakaty
 
 ### Matematyka stosowana
